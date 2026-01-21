@@ -21,12 +21,14 @@ const students = [
 
 // Recupera la classe dello studente 'Marco Lanci'
 const studentName = "Marco Lanci";
+let classFinder = "";
 
-const classFinder = students.find((student) => {
-  if ((student.name = studentName)) {
-    return student.class;
+students.forEach((student) => {
+  if (student.name === studentName) {
+    classFinder = student.class;
   }
 });
 
-console.log("Student Class: ", classFinder.class);
+console.log(classFinder);
+
 // Risultato: '3C'
